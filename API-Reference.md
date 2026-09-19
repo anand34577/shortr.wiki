@@ -88,5 +88,4 @@ every handler:
 the redirect hot path itself: `GET /{code}`.
 
 See also: [MCP Server](MCP-Server) for the AI-agent-facing tool surface
-built on top of this same auth model, and [PLAN.md](https://github.com/anand34577/shortr/blob/main/PLAN.md) for the
-full field-by-field request/response spec.
+built on top of this same auth model.
